@@ -91,6 +91,6 @@ Graphs and confusion matrices
 
 # 👤 Author
 
-# Sahib Noor
+# Ishan Nayak
 Computer Engineering
-Thapar Institute of Engineering and Technology
+Lovely Professional University
