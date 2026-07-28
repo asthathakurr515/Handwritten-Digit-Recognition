@@ -1,0 +1,8 @@
+Model,Accuracy
+KNN (k=3),0.9705
+KNN (k=5),0.9688
+SVM (Linear),0.9404
+SVM (RBF),0.9792
+Logistic Regression (1000 iter),0.926
+Logistic Regression (2000 iter),0.926
+CNN,0.9904000163078308
